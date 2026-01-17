@@ -1,0 +1,112 @@
+nohup: ignoring input
+
+> free-nextjs-admin-dashboard@2.2.2 dev
+> next dev
+
+   ▲ Next.js 16.0.10 (Turbopack)
+   - Local:         http://localhost:3000
+   - Network:       http://192.168.1.69:3000
+
+ ✓ Starting...
+ ✓ Ready in 1430ms
+ ⚠ Cross origin request detected from 192.168.1.69 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ○ Compiling / ...
+ GET /calendar 200 in 14.9s (compile: 13.6s, render: 1297ms)
+ GET / 200 in 9.3s (compile: 8.8s, render: 451ms)
+ GET /form-elements 200 in 10.8s (compile: 10.5s, render: 324ms)
+ GET /profile 200 in 12.5s (compile: 12.3s, render: 208ms)
+ GET /calendar 200 in 62ms (compile: 10ms, render: 52ms)
+ GET / 200 in 17.5s (compile: 16.3s, render: 1176ms)
+ GET / 200 in 70ms (compile: 5ms, render: 65ms)
+ GET / 200 in 82ms (compile: 5ms, render: 76ms)
+ GET /calendar 200 in 80ms (compile: 9ms, render: 71ms)
+ GET / 200 in 105ms (compile: 8ms, render: 98ms)
+ ✓ Compiled in 677ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ ReferenceError: navItems is not defined
+    at AppSidebar (src/layout/AppSidebar.tsx:320:32)
+  318 |                 )}
+  319 |               </h2>
+> 320 |               {renderMenuItems(navItems, "main")}
+      |                                ^
+  321 |             </div>
+  322 |
+  323 |             <div className=""> {
+  digest: '2866251674'
+}
+ GET / 500 in 952ms (compile: 510ms, render: 442ms)
+ ⨯ ReferenceError: navItems is not defined
+    at AppSidebar (src/layout/AppSidebar.tsx:320:32)
+  318 |                 )}
+  319 |               </h2>
+> 320 |               {renderMenuItems(navItems, "main")}
+      |                                ^
+  321 |             </div>
+  322 |
+  323 |             <div className=""> {
+  digest: '2866251674'
+}
+ GET / 200 in 1356ms (compile: 297ms, render: 1059ms)
+ GET / 500 in 333ms (compile: 26ms, render: 308ms)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 619ms
+ GET / 200 in 825ms (compile: 276ms, render: 549ms)
+ GET / 200 in 253ms (compile: 7ms, render: 246ms)
+ GET / 200 in 99ms (compile: 8ms, render: 91ms)
+ ✓ Compiled in 0ms
+ GET / 200 in 1007ms (compile: 475ms, render: 532ms)
+ GET / 200 in 406ms (compile: 7ms, render: 399ms)
+ ✓ Compiled in 624ms
+ GET / 200 in 546ms (compile: 9ms, render: 537ms)
+ GET / 200 in 1335ms (compile: 363ms, render: 973ms)
+ GET / 200 in 286ms (compile: 9ms, render: 277ms)
+ GET / 200 in 470ms (compile: 246ms, render: 224ms)
+ GET / 200 in 151ms (compile: 9ms, render: 142ms)
+ GET / 200 in 88ms (compile: 7ms, render: 81ms)
+ GET / 200 in 99ms (compile: 5ms, render: 94ms)
+ ✓ Compiled in 110ms
+ GET / 200 in 370ms (compile: 232ms, render: 138ms)
+ GET / 200 in 103ms (compile: 5ms, render: 98ms)
+ GET / 200 in 86ms (compile: 5ms, render: 81ms)
+ GET / 200 in 104ms (compile: 6ms, render: 98ms)
+ ✓ Compiled in 492ms
+ GET / 200 in 936ms (compile: 260ms, render: 676ms)
+ GET / 200 in 555ms (compile: 8ms, render: 547ms)
+ ✓ Compiled in 220ms
+ GET / 200 in 745ms (compile: 211ms, render: 534ms)
+ GET / 200 in 304ms (compile: 198ms, render: 106ms)
+ GET / 200 in 329ms (compile: 8ms, render: 321ms)
+ ✓ Compiled in 124ms
+ ✓ Compiled in 127ms
+ ✓ Compiled in 117ms
+ GET / 200 in 439ms (compile: 239ms, render: 200ms)
+ GET / 200 in 113ms (compile: 11ms, render: 102ms)
+ GET / 200 in 132ms (compile: 6ms, render: 126ms)
+ GET / 200 in 101ms (compile: 6ms, render: 95ms)
+ ✓ Compiled in 100ms
+ GET / 200 in 107ms (compile: 7ms, render: 100ms)
+ GET / 200 in 97ms (compile: 5ms, render: 92ms)
+ GET / 200 in 104ms (compile: 5ms, render: 99ms)
+ GET / 200 in 94ms (compile: 6ms, render: 87ms)
+ ✓ Compiled in 108ms
+ GET / 200 in 121ms (compile: 8ms, render: 114ms)
+ GET / 200 in 131ms (compile: 6ms, render: 125ms)
+ GET / 200 in 92ms (compile: 5ms, render: 87ms)
+ GET / 200 in 101ms (compile: 5ms, render: 96ms)
+ ✓ Compiled in 127ms
+ ✓ Compiled in 143ms
+ ✓ Compiled in 147ms
+ GET / 200 in 510ms (compile: 255ms, render: 256ms)
+ GET / 200 in 103ms (compile: 6ms, render: 97ms)
+ GET / 200 in 96ms (compile: 5ms, render: 91ms)
+ GET / 200 in 90ms (compile: 5ms, render: 85ms)
+ ✓ Compiled in 121ms
+ ✓ Compiled in 128ms
+ GET / 200 in 515ms (compile: 290ms, render: 225ms)
+ GET / 200 in 163ms (compile: 5ms, render: 158ms)
+ GET / 200 in 175ms (compile: 36ms, render: 140ms)
+ GET / 200 in 102ms (compile: 5ms, render: 97ms)
+ ✓ Compiled in 128ms
