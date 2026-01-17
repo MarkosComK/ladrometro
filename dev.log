@@ -110,3 +110,36 @@ Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allow
  GET / 200 in 175ms (compile: 36ms, render: 140ms)
  GET / 200 in 102ms (compile: 5ms, render: 97ms)
  ✓ Compiled in 128ms
+ ✓ Compiled in 327ms
+ GET /profile 200 in 329ms (compile: 240ms, render: 89ms)
+ ✓ Compiled in 129ms
+ ✓ Compiled in 146ms
+ ✓ Compiled in 102ms
+ ✓ Compiled in 105ms
+ ✓ Compiled in 238ms
+ ✓ Compiled in 112ms
+ ✓ Compiled in 189ms
+ GET / 200 in 460ms (compile: 293ms, render: 168ms)
+ GET / 200 in 92ms (compile: 5ms, render: 87ms)
+ GET / 200 in 105ms (compile: 5ms, render: 100ms)
+ GET / 200 in 100ms (compile: 5ms, render: 95ms)
+ ✓ Compiled in 184ms
+ ✓ Compiled in 173ms
+ ✓ Compiled in 151ms
+ ✓ Compiled in 107ms
+ ✓ Compiled in 121ms
+ ✓ Compiled in 117ms
+ ✓ Compiled in 192ms
+ ✓ Compiled in 121ms
+ ✓ Compiled in 75ms
+ GET / 200 in 442ms (compile: 224ms, render: 217ms)
+ GET / 200 in 153ms (compile: 22ms, render: 131ms)
+ GET / 200 in 87ms (compile: 5ms, render: 82ms)
+ GET / 200 in 96ms (compile: 7ms, render: 89ms)
+ ✓ Compiled in 71ms
+ ✓ Compiled in 101ms
+ ✓ Compiled in 115ms
+ ✓ Compiled in 181ms
+ ✓ Compiled in 123ms
+ ✓ Compiled in 105ms
+ ✓ Compiled in 99ms
