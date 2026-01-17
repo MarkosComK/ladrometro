@@ -143,3 +143,32 @@ Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allow
  ✓ Compiled in 123ms
  ✓ Compiled in 105ms
  ✓ Compiled in 99ms
+ ✓ Compiled in 104ms
+ ✓ Compiled in 152ms
+ ✓ Compiled in 125ms
+ GET / 200 in 937ms (compile: 228ms, render: 708ms)
+ GET / 200 in 671ms (compile: 6ms, render: 665ms)
+ ✓ Compiled in 548ms
+ GET / 200 in 507ms (compile: 327ms, render: 180ms)
+ GET / 200 in 185ms (compile: 15ms, render: 170ms)
+ GET / 200 in 813ms (compile: 8ms, render: 805ms)
+ ✓ Compiled in 398ms
+ GET / 200 in 907ms (compile: 233ms, render: 674ms)
+ GET / 200 in 539ms (compile: 6ms, render: 534ms)
+ ✓ Compiled in 414ms
+ ✓ Compiled in 0ms
+ GET / 200 in 94ms (compile: 12ms, render: 82ms)
+ GET / 200 in 844ms (compile: 203ms, render: 642ms)
+ ✓ Compiled in 293ms
+ GET / 200 in 786ms (compile: 335ms, render: 451ms)
+ GET / 200 in 811ms (compile: 197ms, render: 614ms)
+ ✓ Compiled in 118ms
+ ✓ Compiled in 107ms
+ ✓ Compiled in 96ms
+ ✓ Compiled in 113ms
+ GET / 200 in 116ms (compile: 9ms, render: 107ms)
+ GET / 200 in 118ms (compile: 6ms, render: 112ms)
+ GET / 200 in 134ms (compile: 7ms, render: 126ms)
+ GET / 200 in 107ms (compile: 5ms, render: 102ms)
+ ✓ Compiled in 126ms
+ ✓ Compiled in 110ms
